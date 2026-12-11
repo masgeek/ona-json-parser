@@ -39,7 +39,7 @@ dependencies {
 
     implementation("com.googlecode.libphonenumber:libphonenumber:8.12.38")
 
-    api("commons-codec:commons-codec:1.15")
+    api("commons-codec:commons-codec:1.23.0")
     api("com.github.rozidan:modelmapper-spring-boot-starter:2.3.1")
 
     implementation("com.opencsv:opencsv:5.5.2")
