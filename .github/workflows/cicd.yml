@@ -19,7 +19,7 @@ jobs:
       MAPBOX_DOWNLOADS_TOKEN: ${{ secrets.MAPBOX_DOWNLOADS_TOKEN }}
     steps:
       - name: Checkout the code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
       - name: set up JDK 11
         uses: actions/setup-java@v1
@@ -46,7 +46,7 @@ jobs:
 
     steps:
       - name: Checkout the code
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
 
       - name: set up JDK 11
         uses: actions/setup-java@v1
