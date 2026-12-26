@@ -44,7 +44,7 @@ dependencies {
 
     implementation("com.opencsv:opencsv:5.5.2")
 
-    implementation("org.apache.commons:commons-collections4:4.4")
+    implementation("org.apache.commons:commons-collections4:4.6.0")
 
     testImplementation("org.junit.jupiter:junit-jupiter-api")
     testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine")
